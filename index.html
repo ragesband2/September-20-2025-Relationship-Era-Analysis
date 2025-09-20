@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relationship Era Comparison</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @keyframes glow {
+            0% { box-shadow: 0 0 5px currentColor; }
+            50% { box-shadow: 0 0 20px currentColor, 0 0 30px currentColor; }
+            100% { box-shadow: 0 0 5px currentColor; }
+        }
+        
+        .glow-animation {
+            animation: glow 2s ease-in-out infinite;
+        }
+        
+        .hue-saturate {
+            transition: filter 2s ease;
+        }
+        
+        .color-cycle-1 { background-color: #ff6b6b; }
+        .color-cycle-2 { background-color: #4ecdc4; }
+        .color-cycle-3 { background-color: #45b7d8; }
+        .color-cycle-4 { background-color: #96ceb4; }
+        .color-cycle-5 { background-color: #feca57; }
+        
+        .audio-playing {
+            border: 2px solid gold;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white min-h-screen">
+    <div class="container mx-auto px-4 py-8">
+        <h1 class="text-4xl font-bold text-center mb-12">Relationship Era Analysis</h1>
+        
+        <!-- Relationship Eras Table -->
+        <div class="mb-16">
+            <h2 class="text-2xl font-semibold mb-6 text-center">Past Relationship Eras</h2>
+            <table class="w-full border-collapse bg-gray-800 rounded-lg overflow-hidden">
+                <thead>
+                    <tr class="bg-gray-700">
+                        <th class="p-4 text-left">Era Name</th>
+                        <th class="p-4 text-left">Description</th>
+                        <th class="p-4 text-left">Visual Representation</th>
+                        <th class="p-4 text-left">Why It Didn't Work</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="border-b border-gray-700 hover:bg-gray-700 transition-colors">
+                        <td class="p-4 font-medium">Monogamy Era</td>
+                        <td class="p-4">Traditional one-partner relationship</td>
+                        <td class="p-4">
+                            <img src="https://picsum.photos/seed/monogamy/150/100.jpg" 
+                                 alt="Monogamy Era" 
+                                 class="rounded cursor-pointer hue-saturate w-full h-auto"
+                                 onclick="transformImage(this)">
+                        </td>
+                        <td class="p-4">Felt restrictive and limiting</td>
+                    </tr>
+                    <tr class="border-b border-gray-700 hover:bg-gray-700 transition-colors">
+                        <td class="p-4 font-medium">Bigamy Era</td>
+                        <td class="p-4">Simultaneous multiple partners</td>
+                        <td class="p-4">
+                            <img src="https://picsum.photos/seed/bigamy/150/100.jpg" 
+                                 alt="Bigamy Era" 
+                                 class="rounded cursor-pointer hue-saturate w-full h-auto"
+                                 onclick="transformImage(this)">
+                        </td>
+                        <td class="p-4">Complexity caused trust issues</td>
+                    </tr>
+                    <tr class="border-b border-gray-700 hover:bg-gray-700 transition-colors">
+                        <td class="p-4 font-medium">Ex Era</td>
+                        <td class="p-4">Relationships with former partners</td>
+                        <td class="p-4">
+                            <img src="https://picsum.photos/seed/ex-era/150/100.jpg" 
+                                 alt="Ex Era" 
+                                 class="rounded cursor-pointer hue-saturate w-full h-auto"
+                                 onclick="transformImage(this)">
+                        </td>
+                        <td class="p-4">Emotional baggage was overwhelming</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Open vs Closed Relationship Reasons -->
+        <div>
+            <h2 class="text-2xl font-semibold mb-6 text-center">10 Reasons for Open Relationships</h2>
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- Reason 1 -->
+                <div class="bg-gray-800 p-6 rounded-lg hover:bg-gray-700 transition-all duration-300 cursor-pointer glow-animation color-cycle-1"
+                     onclick="playVoice('reason1')">
+                    <h3 class="text-xl font-bold mb-3">Reason 1: Loyalty & Trust</h3>
+                    <p>Loyalty means having broad perspectives. True love involves trust, not jealousy.</p>
+                    <img src="https://picsum.photos/seed/trust/200/120.jpg" 
+                         alt="Trust" 
+                         class="mt-4 rounded hue-saturate w-full h-auto"
+                         onclick="transformImage(this)">
+                </div>
+
+                <!-- Reason 2 -->
+                <div class="bg-gray-800 p-6 rounded-lg hover:bg-gray-700 transition-all duration-300 cursor-pointer glow-animation color-cycle-2"
+                     onclick="playVoice('reason2')">
+                    <h3 class="text-xl font-bold mb-3">Reason 2: Emotional Freedom</h3>
+                    <p>No strings attached. Enjoy social events without complications.</p>
+                    <img src="https://picsum.photos/seed/freedom/200/120.jpg" 
+                         alt="Freedom" 
+                         class="mt-4 rounded hue-saturate w-full h-auto"
+                         onclick="transformImage(this)">
+                </div>
+
+                <!-- Reason 3 -->
+                <div class="bg-gray-800 p-6 rounded-lg hover:bg-gray-700 transition-all duration-300 cursor-pointer glow-animation color-cycle-3"
+                     onclick="playVoice('reason3')">
+                    <h3 class="text-xl font-bold mb-3">Reason 3: No Third Wheel Issues</h3>
+                    <p>When someone has two options, they must choose between you or the other person.</p>
+                    <img src="https://picsum.photos/seed/thirdwheel/200/120.jpg" 
+                         alt="Third Wheel" 
+                         class="mt-4 rounded hue-saturate w-full h-auto"
+                         onclick="transformImage(this)">
+                </div>
+
+                <!-- Reason 4 -->
+                <div class="bg-gray-800 p-6 rounded-lg hover:bg-gray-700 transition-all duration-300 cursor-pointer glow-animation color-cycle-4"
+                     onclick="playVoice('reason4')">
+                    <h3 class="text-xl font-bold mb-3">Reason 4: Clear Boundaries</h3>
+                    <p>If they don't resolve their mess and become a third wheel, secrets come out.</p>
+                    <img src="https://picsum.photos/seed/boundaries/200/120.jpg" 
+                         alt="Boundaries" 
+                         class="mt-4 rounded hue-saturate w-full h-auto"
+                         onclick="transformImage(this)">
+                </div>
+
+                <!-- Reason 5 -->
+                <div class="bg-gray-800 p-6 rounded-lg hover:bg-gray-700 transition-all duration-300 cursor-pointer glow-animation color-cycle-5"
+                     onclick="playVoice('reason5')">
+                    <h3 class="text-xl font-bold mb-3">Reason 5: Mutual Respect</h3>
+                    <p>When you argue with them about their two choices, they must decide if it's you or them.</p>
+                    <img src="https://picsum.photos/seed/respect/200/120.jpg" 
+                         alt="Respect" 
+                         class="mt-4 rounded hue-saturate w-full h-auto"
+                         onclick="transformImage(this)">
+                </div>
+
+                <!-- Reason 6 -->
+                <div class="bg-gray-800 p-6 rounded-lg hover:bg-gray-700 transition-all duration-300 cursor-pointer glow-animation color-cycle-1"
+                     onclick="playVoice('reason6')">
+                    <h3 class="text-xl font-bold mb-3">Reason 6: Moving Forward</h3>
+                    <p>When ex-girlfriends are confused about who to choose, automatically move on if they can't decide quickly.</p>
+                    <img src="https://picsum.photos/seed/movingforward/200/120.jpg" 
+                         alt="Moving Forward" 
+                         class="mt-4 rounded hue-saturate w-full h-auto"
+                         onclick="transformImage(this)">
+                </div>
+
+                <!-- Reason 7 -->
+                <div class="bg-gray-800 p-6 rounded-lg hover:bg-gray-700 transition-all duration-300 cursor-pointer glow-animation color-cycle-2"
+                     onclick="playVoice('reason7')">
+                    <h3 class="text-xl font-bold mb-3">Reason 7: New Beginnings</h3>
+                    <p>I accept reality that they're stuck forever in the past while I'm happy with new years vs new exes.</p>
+                    <img src="https://picsum.photos/seed/newbeginnings/200/120.jpg" 
+                         alt="New Beginnings" 
+                         class="mt-4 rounded hue-saturate w-full h-auto"
+                         onclick="transformImage(this)">
+                </div>
+
+                <!-- Reason 8 -->
+                <div class="bg-gray-800 p-6 rounded-lg hover:bg-gray-700 transition-all duration-300 cursor-pointer glow-animation color-cycle-3"
+                     onclick="playVoice('reason8')">
+                    <h3 class="text-xl font-bold mb-3">Reason 8: No Regrets</h3>
+                    <p>Will they go back to their ex? Definitely not anymore.</p>
+                    <img src="https://picsum.photos/seed/noregrets/200/120.jpg" 
+                         alt="No Regrets" 
+                         class="mt-4 rounded hue-saturate w-full h-auto"
+                         onclick="transformImage(this)">
+                </div>
+
+                <!-- Reason 9 -->
+                <div class="bg-gray-800 p-6 rounded-lg hover:bg-gray-700 transition-all duration-300 cursor-pointer glow-animation color-cycle-4"
+                     onclick="playVoice('reason9')">
+                    <h3 class="text-xl font-bold mb-3">Reason 9: Equal Breakups</h3>
+                    <p>When they break up with you, you also have the right to break up with them.</p>
+                    <img src="https://picsum.photos/seed/equalbreakup/200/120.jpg" 
+                         alt="Equal Breakups" 
+                         class="mt-4 rounded hue-saturate w-full h-auto"
+                         onclick="transformImage(this)">
+                </div>
+
+                <!-- Reason 10 -->
+                <div class="bg-gray-800 p-6 rounded-lg hover:bg-gray-700 transition-all duration-300 cursor-pointer glow-animation color-cycle-5"
+                     onclick="playVoice('reason10')">
+                    <h3 class="text-xl font-bold mb-3">Reason 10: Authentic Connection</h3>
+                    <p>Open relationships foster genuine connections based on mutual respect rather than possession.</p>
+                    <img src="https://picsum.photos/seed/authenticconnection/200/120.jpg" 
+                         alt="Authentic Connection" 
+                         class="mt-4 rounded hue-saturate w-full h-auto"
+                         onclick="transformImage(this)">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Audio Elements -->
+    <audio id="voice1" preload="auto">
+        <source src="data:audio/wav;base64,UklGRigAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=" type="audio/wav">
+    </audio>
+    <audio id="voice2" preload="auto">
+        <source src="data:audio/wav;base64,UklGRigAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=" type="audio/wav">
+    </audio>
+    <audio id="voice3" preload="auto">
+        <source src="data:audio/wav;base64,UklGRigAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=" type="audio/wav">
+    </audio>
+    <audio id="voice4" preload="auto">
+        <source src="data:audio/wav;base64,UklGRigAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=" type="audio/wav">
+    </audio>
+    <audio id="voice5" preload="auto">
+        <source src="data:audio/wav;base64,UklGRigAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=" type="audio/wav">
+    </audio>
+    <audio id="voice6" preload="auto">
+        <source src="data:audio/wav;base64,UklGRigAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=" type="audio/wav">
+    </audio>
+    <audio id="voice7" preload="auto">
+        <source src="data:audio/wav;base64,UklGRigAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=" type="audio/wav">
+    </audio>
+    <audio id="voice8" preload="auto">
+        <source src="data:audio/wav;base64,UklGRigAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=" type="audio/wav">
+    </audio>
+    <audio id="voice9" preload="auto">
+        <source src="data:audio/wav;base64,UklGRigAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=" type="audio/wav">
+    </audio>
+    <audio id="voice10" preload="auto">
+        <source src="data:audio/wav;base64,UklGRigAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=" type="audio/wav">
+    </audio>
+
+    <script>
+        // Image transformation function
+        function transformImage(img) {
+            img.classList.add('hue-saturate');
+            
+            // Apply random hue rotation and saturation
+            const hue = Math.floor(Math.random() * 360);
+            const saturate = Math.floor(Math.random() * 100) + 100; // 100-200%
+            
+            img.style.filter = `hue-rotate(${hue}deg) saturate(${saturate}%)`;
+            
+            // Remove class after animation
+            setTimeout(() => {
+                img.classList.remove('hue-saturate');
+            }, 2000);
+        }
+
+        // Voice playback function
+        function playVoice(reasonNum) {
+            const audio = document.getElementById(`voice${reasonNum}`);
+            
+            // Reset and play audio
+            audio.currentTime = 0;
+            audio.play().catch(e => console.log("Audio play failed:", e));
+            
+            // Add visual feedback
+            event.target.classList.add('audio-playing');
+            setTimeout(() => {
+                event.target.classList.remove('audio-playing');
+            }, 2000);
+        }
+
+        // Color cycling for reason cards
+        const colorClasses = ['color-cycle-1', 'color-cycle-2', 'color-cycle-3', 'color-cycle-4', 'color-cycle-5'];
+        let currentIndex = 0;
+
+        setInterval(() => {
+            const activeCards = document.querySelectorAll('.glow-animation');
+            activeCards.forEach(card => {
+                card.classList.remove(...colorClasses);
+                card.classList.add(colorClasses[currentIndex]);
+            });
+            currentIndex = (currentIndex + 1) % colorClasses.length;
+        }, 2000);
+
+        // Initialize first color
+        document.addEventListener('DOMContentLoaded', () => {
+            const activeCards = document.querySelectorAll('.glow-animation');
+            activeCards.forEach(card => {
+                card.classList.add(colorClasses[0]);
+            });
+        });
+
+        // Prevent skipping by ensuring all animations complete
+        document.addEventListener('click', (e) => {
+            if (e.target.matches('.cursor-pointer')) {
+                e.preventDefault();
+                e.stopPropagation();
+            }
+        });
+    </script>
+</body>
+</html>
